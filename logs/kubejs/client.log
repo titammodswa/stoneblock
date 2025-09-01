@@ -1,0 +1,16 @@
+[23:55:34] [INIT] KubeJS 2101.7.1-build.181; MC 2101 NeoForge
+[23:55:34] [INIT] Loaded plugins:
+[23:55:34] [INIT] - dev.latvian.mods.kubejs.BuiltinKubeJSPlugin
+[23:55:34] [INIT] - dev.latvian.mods.kubejs.client.BuiltinKubeJSClientPlugin
+[23:55:34] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[23:55:34] [INIT] - net.zhaiji.kubejscurios.kubejs.KubeJSCuriosPlugin
+[23:55:34] [INIT] - com.benbenlaw.kubejsde.kubejs.KubeJSDEPlugin
+[23:55:34] [INIT] - com.bobvarioa.kubejspowah.KubeJSPowahPlugin
+[23:55:34] [INIT] - dev.latvian.mods.kubejs.mekanism.MekanismKubeJSPlugin
+[23:55:34] [INIT] - com.glodblock.github.extendedae.xmod.kjs.KJSPlugin
+[23:55:34] [INIT] - com.bobvarioa.kubejsprojecte.kubejs.KubeJSProjectEPlugin
+[23:55:34] [INIT] - com.klikli_dev.occultism_kubejs.KubeJSOccultismPlugin
+[23:55:34] [INFO] client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[23:55:34] [INFO] Loaded script client_scripts:main.js in 0.0 s
+[23:55:34] [INFO] Loaded 1/1 KubeJS client scripts in 0.013 s with 0 errors and 0 warnings
+[23:55:45] [INFO] Client resource reload complete!

@@ -1,0 +1,2192 @@
+{
+  "export": {
+    "filesSelection": [
+      {
+        "path": "config",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis\\apotheosis.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis\\apothic_attributes.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis\\apothic_enchanting.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis\\enchantments.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apotheosis\\name_generation.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ars_nouveau",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ars_ocultas",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\armor_pierce.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\armor_shred.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\arrow_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\arrow_velocity.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\cold_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\crit_chance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\crit_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\current_hp_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\dodge_chance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\draw_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\experience_gained.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\fire_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\ghost_health.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\healing_received.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\life_steal.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\mining_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\overheal.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\projectile_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\prot_pierce.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\apothic_attributes\\prot_shred.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.drygmy.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.feather.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.mana_regen.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.max_mana.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.saturation.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.spell_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.warding.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.weight.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\ars_nouveau\\ars_nouveau.perk.wixie.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\botanypots",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\botanypots\\growth.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\botanypots\\yield.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\caelus",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\caelus\\fall_flying.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.armor.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.armor_toughness.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.attack_damage.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.attack_knockback.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.attack_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.burning_time.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.explosion_knockback_resistance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.fall_damage_multiplier.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.flying_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.follow_range.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.gravity.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.jump_strength.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.knockback_resistance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.luck.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.max_absorption.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.max_health.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.movement_efficiency.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.movement_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.oxygen_bonus.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.safe_fall_distance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.scale.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.step_height.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\generic.water_movement_efficiency.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.block_break_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.block_interaction_range.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.entity_interaction_range.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.mining_efficiency.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.sneaking_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.submerged_mining_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\player.sweeping_damage_ratio.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\minecraft\\zombie.spawn_reinforcements.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\neoforge",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\neoforge\\nametag_distance.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix\\neoforge\\swim_speed.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\bhc",
+        "isSelected": true
+      },
+      {
+        "path": "config\\bhc\\drops.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\ResourceCache",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\BrandonsCore.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\contributors.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\contributors.json.etag",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\DraconicEvolution.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\hud_settings.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\brandon3055\\ModuleStats.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\CoroUtil",
+        "isSelected": true
+      },
+      {
+        "path": "config\\CoroUtil\\General.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\drippyloadingscreen",
+        "isSelected": true
+      },
+      {
+        "path": "config\\drippyloadingscreen\\options.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\assets",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\customization",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\custom_locals",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\layout_editor",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\layout_editor\\widgets",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\panoramas",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\slideshows",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\ui_themes",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\ui_themes\\dark.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\ui_themes\\light.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\customizablemenus.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\custom_gui_screens.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\legacy_checklist.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\options.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fancymenu\\user_variables.db",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\client-config.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\machine-agriculture-husbandry.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\machine-core.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\machine-generator.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\machine-misc.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\industrialforegoing\\machine-resource-production.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\bronze.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\copper.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\creative.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\diamond.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\electrum.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\emerald.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\gold.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\invar.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\iron.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\platinum.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\silver.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\steel.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\stone.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks\\jetpacks\\wood.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\hide-blocks.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\hide-entities.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\jade.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\plugins.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\sort-order.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei",
+        "isSelected": true
+      },
+      {
+        "path": "config\\justzoom",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete\\locals",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete\\locals\\de_de.local",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete\\locals\\en_us.local",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete\\locals\\pl_pl.local",
+        "isSelected": true
+      },
+      {
+        "path": "config\\konkrete\\locals\\pt_br.local",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Mekanism",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Mekanism\\client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Mekanism\\common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Mekanism\\startup.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ProjectE",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ProjectE\\client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ProjectE\\common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\allowed_sounds.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\occlusion.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\reflectivity.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\soundphysics.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\spark",
+        "isSelected": true
+      },
+      {
+        "path": "config\\spark\\tmp",
+        "isSelected": true
+      },
+      {
+        "path": "config\\spark\\tmp\\about.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\titanium",
+        "isSelected": true
+      },
+      {
+        "path": "config\\titanium\\titanium-tags.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\titanium\\titanium.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\advanced_ae-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ae2-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ae2-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ae2wtlib.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\aeinfinitybooster-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alltheleaks.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\amendments-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\amendments-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\apothic_spawners.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ars_nouveau-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ars_nouveau-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ars_nouveau-startup.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\balm-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\balm-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\bhc-startup.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\botanypots.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\buildinggadgets2-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ccl.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cobblegengalore-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\compactmachines-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\computercraft-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\corpsecurioscompat-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cosmeticarmorreworked-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cosmeticarmorreworked-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\create-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\create-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\createaddition-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\crystalix-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\crystalix-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cucumber-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cucumber-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cucumber-tags.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cupboard.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\curios-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\curios-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\darkmodeeverywhere-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\darkmodeeverywhereshaders.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\dummmmmmy-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\dummmmmmy-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\easy_villagers-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-fingerprint.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-mixins.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-options.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\EnderStorage.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\entangled-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\entityculling.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\extendedae-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\extremesoundmuffler-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\farmersdelight-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\farmersdelight-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fluxnetworks-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fluxnetworks-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\flywheel-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fml.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ftbchunks-client.snbt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ftblibrary-client.snbt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ftbqopt.snbt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ftbquests-client.snbt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ftbultimine-client.snbt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\guideme.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\highlighter.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\immediatelyfast.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\iris-excluded.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\iris.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironfurnaces-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ironjetpacks-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\mcjtylib-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\megacells-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\modernfix-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\modernfix-mixins.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\modonomicon-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\modularrouters-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\modularrouters-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\monocle.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\moonlight-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\moonlight-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\MouseTweaks.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\naturescompass-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\naturescompass-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\neoforge-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\neoforge-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\nolijium.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\notenoughanimations.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\observable.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\occultism-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\occultism-startup.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\particular-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\patchouli-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\placebo.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\polylib.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ponder-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\powah.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\productivebees-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sfm-client-program-editor.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sfm-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\shrink.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\simplebackups-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\simplemagnets-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sodium-fingerprint.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sodium-mixins.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sodium-options.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sodiumextras-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedbackpacks-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedcore-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedcore-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedstorage-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedstorage-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\storagedrawers-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\storagedrawers-common.v2.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\supplementaries-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\supplementaries-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\torchmaster.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\trashcans-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\trashslot-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-item-arm-adjustments.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waystones-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaerominimap-common.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaerominimap.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaerominimap_entities.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaeropatreon.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaeroworldmap-common.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xaeroworldmap.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\xnet-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "crash-reports",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.23.56-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.25.04-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.27.03-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.29.08-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.30.18-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.33.33-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.38.29-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.41.42-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.43.08-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.48.34-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.48.50-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.51.23-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.53.15-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2025-08-29_23.54.18-fml.txt",
+        "isSelected": false
+      },
+      {
+        "path": "datapacks",
+        "isSelected": false
+      },
+      {
+        "path": "defaultconfigs",
+        "isSelected": false
+      },
+      {
+        "path": "defaultconfigs\\ftbqoptimizer.snbt",
+        "isSelected": false
+      },
+      {
+        "path": "downloads",
+        "isSelected": false
+      },
+      {
+        "path": "downloads\\log.json",
+        "isSelected": false
+      },
+      {
+        "path": "fancymenu_data",
+        "isSelected": false
+      },
+      {
+        "path": "fancymenu_data\\cached_data",
+        "isSelected": false
+      },
+      {
+        "path": "fancymenu_data\\fancymenu_temp",
+        "isSelected": false
+      },
+      {
+        "path": "fancymenu_data\\last_world.fmdata",
+        "isSelected": false
+      },
+      {
+        "path": "kubejs",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs\\textures",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs\\textures\\block",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs\\textures\\block\\example_block.png",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs\\textures\\item",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\assets\\kubejs\\textures\\item\\example_item.png",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\client_scripts",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\client_scripts\\main.js",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\config",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\config\\client.json",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\config\\common.json",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\config\\web_server.json",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\data",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\server_scripts",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\server_scripts\\main.js",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\startup_scripts",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\startup_scripts\\main.js",
+        "isSelected": true
+      },
+      {
+        "path": "kubejs\\README.txt",
+        "isSelected": true
+      },
+      {
+        "path": "local",
+        "isSelected": false
+      },
+      {
+        "path": "local\\kubejs",
+        "isSelected": false
+      },
+      {
+        "path": "local\\kubejs\\export",
+        "isSelected": false
+      },
+      {
+        "path": "local\\kubejs\\exported_packs",
+        "isSelected": false
+      },
+      {
+        "path": "local\\kubejs\\local_server_scripts",
+        "isSelected": false
+      },
+      {
+        "path": "local\\kubejs\\dev.json",
+        "isSelected": false
+      },
+      {
+        "path": "logs",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\kubejs",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\kubejs\\client.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\kubejs\\server.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\kubejs\\startup.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-1.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-10.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-11.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-12.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-13.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-14.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-15.json",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-2.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-3.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-4.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-5.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-6.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-7.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-8.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\telemetry\\20250829-9.json.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-1.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-4.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-5.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-6.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2025-08-29-7.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-1.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-4.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-5.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\latest.log",
+        "isSelected": false
+      },
+      {
+        "path": "mods",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\AdvancedAE-1.4.3-1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ae2jeiintegration-1.2.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ae2wtlib-19.2.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\aeinfinitybooster-neoforge-1.21.1-1.0.0.52.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\allthecompressed-1.21.1-4.3.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\alltheleaks-1.0.1+1.21.1-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\amendments-1.21-2.0.5-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Apotheosis-1.21.1-8.4.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ApothicAttributes-1.21.1-2.9.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ApothicEnchanting-1.21.1-1.5.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ApothicSpawners-1.21.1-1.3.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\appliedenergistics2-19.2.15.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\architectury-13.0.8-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ars_nouveau-1.21.1-5.10.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ars_ocultas-1.21.1-2.2.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\athena-neoforge-1.21-4.0.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\attributefix-neoforge-1.21.1-21.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\baguettelib-1.21.1-NeoForge-1.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\balm-neoforge-1.21.1-21.0.49.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\baubley-heart-canisters-1.21.1-1.2.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\bookshelf-neoforge-1.21.1-21.1.68.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\botanypots-neoforge-1.21.1-21.1.39.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\BrandonsCore-1.21.1-3.2.1.307.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\buildinggadgets2-1.3.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\caelus-neoforge-7.0.1+1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cc-tweaked-1.21.1-forge-1.113.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\chipped-neoforge-1.21.1-4.0.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cloth-config-15.0.140-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Clumps-neoforge-1.21.1-19.0.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cobblegengalore-1.21.1-0.2.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\CodeChickenLib-1.21.1-4.6.1.524.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\compactmachines-neoforge-7.0.22.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\connectedglass-1.1.14-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ConstructionSticks-1.21.1-1.2.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Controlling-neoforge-1.21.1-19.0.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\coroutil-neoforge-1.21.0-1.3.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\corpse-neoforge-1.21.1-1.1.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\corpsecurioscompat-1.21.1-NeoForge-3.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\crystalix-1.6.0_neoforge_1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Cucumber-1.21.1-8.0.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cupboard-1.21-2.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\curios-neoforge-9.5.1+1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\darkmodeeverywhere-1.21-1.3.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Draconic-Evolution-1.21.1-3.1.3.627.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\drippyloadingscreen_neoforge_3.0.12_MC_1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\dummmmmmy-1.21-2.0.9-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\easy-villagers-neoforge-1.21.1-1.1.23.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\elevatorid-neoforge-1.21.1-1.11.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\elytraslot-neoforge-9.0.2+1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\embeddium-1.0.15+mc1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\EnderStorage-1.21.1-2.13.0.191.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\entangled-1.3.20-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\entityculling-neoforge-1.8.2-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ExtendedAE-1.21-2.2.18-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ExtremeSoundMuffler-3.51_NeoForge-1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fancymenu_neoforge_3.7.0_MC_1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FarmersDelight-1.21.1-1.2.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fastleafdecay-35.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FluxNetworks-1.21.1-8.0.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-chunks-neoforge-2101.1.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-jei-extras-21.1.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-library-neoforge-2101.1.19.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-quests-neoforge-2101.1.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-teams-neoforge-2101.1.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ftb-ultimine-neoforge-2101.1.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FTBQuestsOptimizer-neoforge-3.1.0-1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fuelgoeshere-1.21.1-1.2.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fusion-1.2.11a-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\geckolib-neoforge-1.21.1-4.7.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Glodium-1.21-2.2-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\gpumemleakfix-1.21-1.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\guideme-21.1.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Highlighter-1.21-neoforge-1.1.11.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Iceberg-1.21.1-neoforge-1.3.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ImmediatelyFast-NeoForge-1.6.6+1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\industrialforegoing-1.21-3.6.29.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\iris-neoforge-1.8.12+mc1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ironfurnaces-neoforge-1.21.1-4.2.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\IronJetpacks-1.21.1-8.0.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Jade-1.21.1-NeoForge-15.10.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jei-1.21.1-neoforge-19.21.2.313.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\konkrete_neoforge_1.9.9_MC_1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kotlinforforge-5.9.0-all.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejs-mekanism-neoforge-2101.1.6-build.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejs-neoforge-2101.7.1-build.181.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejsde-1.21.1-1.0.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejspowah-1.3.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejsprojecte-1.3.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kubejs_curios_neoforge_1.21.1-1.0.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mcjtylib-1.21-9.0.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\megacells-4.10.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Mekanism-1.21.1-10.7.15.81.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\melody_neoforge_1.0.10_MC_1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mob_grinding_utils-1.1.10+mc1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\modonomicon-1.21.1-neoforge-1.115.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\modular-routers-13.2.3+mc1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\monocle-0.2.2.ms.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\moonlight-1.21-2.22.6-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\NaturesCompass-1.21.1-3.0.3-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\nolijium-0.5.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\notenoughanimations-neoforge-1.10.2-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\observable-5.4.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\occultism-1.21.1-neoforge-1.191.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\occultism_kubejs-1.21.1-neoforge-1.8.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\particular-1.21.1-NeoForge-1.1.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Patchouli-1.21.1-92-NEOFORGE.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\pipez-neoforge-1.21.1-1.2.19.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Placebo-1.21.1-9.9.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\polyeng-0.4.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\polylib-2100.0.3-build.172-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\polymorph-neoforge-1.1.0+1.21.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Powah-6.2.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\prickle-neoforge-1.21.1-21.1.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\productivebees-1.21.1-13.9.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ProjectE-1.21.1-PE1.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\pylons-1.21.1-5.2.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\resourcefullib-neoforge-1.21-3.0.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\rftoolsbase-1.21-6.0.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\rhino-2101.2.7-build.77.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Searchables-neoforge-1.21.1-1.0.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\shrink-2.0.1.47-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\SimpleBackups-1.21-4.0.19.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\simplemagnets-1.1.12c-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\SmartBrainLib-neoforge-1.21.1-1.16.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sophisticatedbackpacks-1.21.1-3.24.21.1314.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sophisticatedcore-1.21.1-1.3.65.1096.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sophisticatedstorage-1.21.1-1.4.50.1235.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sound-physics-remastered-neoforge-1.21.1-1.4.15.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\spark-1.10.124-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\StorageDrawers-neoforge-1.21.1-13.11.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Super Factory Manager (SFM)-MC1.21.1-4.24.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642corelib-1.1.18a-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supplementaries-1.21-3.4.12-neoforge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\tiab-neoforge-6.5.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\titanium-1.21-4.0.37.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\torchmaster-neoforge-1.21.1-21.1.5-beta.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\trashcans-1.0.18c-neoforge-mc1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\trashslot-neoforge-1.21.1-21.1.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\watut-neoforge-1.21.0-1.2.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\waystones-neoforge-1.21.1-21.1.22.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\XaerosWorldMap_1.39.12_NeoForge_1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Xaeros_Minimap_25.2.10_NeoForge_1.21.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\xnet-1.21-7.0.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\xnetgases-1.21.1-6.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "patchouli_books",
+        "isSelected": false
+      },
+      {
+        "path": "resourcepacks",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\AE2Blackout-V1.2.3.zip",
+        "isSelected": true
+      },
+      {
+        "path": "saves",
+        "isSelected": false
+      },
+      {
+        "path": "schematics",
+        "isSelected": false
+      },
+      {
+        "path": "shaderpacks",
+        "isSelected": true
+      },
+      {
+        "path": "shaderpacks\\ComplementaryReimagined_r5.5.1.zip",
+        "isSelected": true
+      },
+      {
+        "path": "shaderpacks\\ComplementaryUnbound_r5.5.1.zip",
+        "isSelected": true
+      },
+      {
+        "path": "stoneblock",
+        "isSelected": false
+      },
+      {
+        "path": "stoneblock\\LICENSE",
+        "isSelected": false
+      },
+      {
+        "path": "stoneblock-1",
+        "isSelected": false
+      },
+      {
+        "path": "stoneblock-1\\LICENSE",
+        "isSelected": false
+      },
+      {
+        "path": "xaero",
+        "isSelected": false
+      },
+      {
+        "path": "xaero\\world-map",
+        "isSelected": false
+      },
+      {
+        "path": ".curseclient",
+        "isSelected": false
+      },
+      {
+        "path": "LICENSE",
+        "isSelected": false
+      },
+      {
+        "path": "minecraftinstance.json",
+        "isSelected": false
+      },
+      {
+        "path": "options.txt",
+        "isSelected": false
+      },
+      {
+        "path": "patchouli_data.json",
+        "isSelected": false
+      }
+    ],
+    "recommendedRam": 8160,
+    "enableRecommendedRam": true
+  }
+}
